@@ -1,0 +1,11 @@
+# Ignore all Windows executable files
+*.exe
+
+# (Optional) Also ignore any backup or temp files
+*.log
+*.tmp
+
+# (Optional) Ignore build folders if you're compiling code
+/bin/
+/build/
+/dist/
